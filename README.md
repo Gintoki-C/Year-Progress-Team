@@ -1,8 +1,12 @@
 # 年度进度助手（纯 Go 原生版）
 
+![年度进度助手图标](assets/icon.png)
+
 由 Electron 版 `year-progress-app` 迁移而来的 Windows 桌面程序，用于常驻显示年 / 月 / 周进度。
 
 界面完全用 Win32 + GDI+ 绘制，不依赖 WebView2 / Chromium / 前端框架，常驻内存约为原版的十分之一。
+
+![年视图主面板](assets/year-view.png)
 
 ## 功能
 
@@ -55,7 +59,7 @@ year-progress-wails/
 ├── promotion_windows.go       # 自动把托盘图标固定到任务栏（IsPromoted）
 ├── autostart_*.go             # 开机自启（HKCU Run）
 ├── singleinstance_windows.go  # 单实例互斥
-└── assets/icon.ico            # 备用图标资源
+└── assets/                    # icon.ico 备用图标；icon.png、year-view.png 截图
 ```
 
 ## 实现要点
